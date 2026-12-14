@@ -80,7 +80,7 @@ A few more limits I want you to know. The MIT House file for 1976 to 2024 comes 
 - **GerryChain**, for the ensemble test only: https://github.com/mggg/GerryChain, docs: https://gerrychain.readthedocs.io/en/v1.0.0/
 - **OpenElections**, precinct-level results index: https://github.com/orgs/openelections/repositories
 
-See `BUILD_REPORT.md` for exactly which files I used, what ran, and what (if anything) failed or was approximated.
+See [BUILD_REPORT.md](BUILD_REPORT.md) for exactly which files I used, what ran, and what (if anything) failed or was approximated.
 
 ## License and honesty note
 
